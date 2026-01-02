@@ -1,0 +1,8 @@
+{
+  "cron": {
+    "job-alert": {
+      "schedule": "0 */4 * * *",
+      "command": "npm start"
+    }
+  }
+}

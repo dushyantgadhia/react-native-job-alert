@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+spend.json
+sentJobs.json
+npm-debug.log*
+.DS_Store
